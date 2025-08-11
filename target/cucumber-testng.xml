@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testng-results failed="1" passed="1" skipped="0" total="2">
+    <suite duration-ms="126600" name="io.cucumber.core.plugin.TestNGFormatter">
+        <test duration-ms="126600" name="io.cucumber.core.plugin.TestNGFormatter">
+            <class name="Contact Us Form Functionality">
+                <test-method duration-ms="73449" finished-at="2025-07-25T10:11:11.764700500Z" name="Submit Contact Us form with invalid email" started-at="2025-07-25T10:09:58.015931900Z" status="FAIL">
+                    <exception class="java.lang.AssertionError">
+                        <message><![CDATA[Given User is on the Contact Us Pages.......................................passed
+When User enters in the Email ID field from excel data "1"..................passed
+And clicking on the submit button by user...................................passed
+Then User should see an error message indicating an invalid mail "1"........failed
+]]></message>
+                        <full-stacktrace><![CDATA[java.lang.AssertionError: Unexpected confirmation message for invalid input
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertFalse(Assert.java:65)
+	at stepDefinitions.ContactUsStepsDDT.validateContactOutcome(ContactUsStepsDDT.java:47)
+	at stepDefinitions.ContactUsStepsDDT.user_should_see_an_error_message_indicating_an_invalid_email_format(ContactUsStepsDDT.java:111)
+	at ✽.User should see an error message indicating an invalid mail "1"(file:///C:/Users/msrip/eclipse-workspace/EventManagementAutomation/src/test/resources/Features/ContactUsDDT.feature:7)
+]]></full-stacktrace>
+                    </exception>
+                </test-method>
+                <test-method duration-ms="52316" finished-at="2025-07-25T10:12:04.234807100Z" name="Submit Contact Us form with valid details" started-at="2025-07-25T10:11:11.864824500Z" status="PASS"/>
+            </class>
+        </test>
+    </suite>
+</testng-results>
